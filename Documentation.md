@@ -1,0 +1,1 @@
+Go to: https://gantt-schedule-timeline-calendar.neuronet.io/documentation/getting-started
